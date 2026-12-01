@@ -152,6 +152,10 @@ The tests cover parsing each exchange's format, order-book walking and slippage,
 
 Disk use is roughly 15–25 MB per day.
 
+## Design notes
+
+Decisions, the roadmap and rejected ideas are in [docs/DESIGN-NOTES.md](docs/DESIGN-NOTES.md).
+
 ## Not in this phase (on purpose)
 
 Telegram, trading, learning and paid channels are left out until the data says they're worth building. The logger never trades.
