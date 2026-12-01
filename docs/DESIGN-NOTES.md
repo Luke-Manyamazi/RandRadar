@@ -118,3 +118,4 @@ When evaluating new ideas, prompts or posts:
 | 2026-11-20 | `--check` snapshot | Endpoints work; premium is priced into all ZAR crypto prices |
 | 2026-11-30 | Claude stock-trading prompts thread | Not RandRadar's job |
 | 2026-12-01 | Six-agent trading desk prompt | Adopted governance rules as code for Phases 1 and 3 |
+| 2026-12-01 | n8n workflow tutorial (AdiiX post, "Contractor Callout Automation") | No-code automation. Possible later for the slow loop (delivering reports, admin alerts, alert-channel plumbing). Not for the trade path |
